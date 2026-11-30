@@ -13,7 +13,7 @@ $$\sum_{j=-n}^{n}\binom{2n}{n+j}^2 j\,(H_{n+j}-H_{n-j}) = \binom{4n-1}{2n}$$
 
 ## Verification
 
-- Checked with Lean 4.33.1 and the Mathlib pinned by `formal-conjectures` commit `9097e2f`: `Bala.bala_a259557` compiled in ~1m 15s and `OMA.solution` in ~46s, both depending only on standard axioms `[propext, Classical.choice, Quot.sound]` (no `sorry`).
+- Checked with Lean 4.33.1 and the Mathlib pinned by `formal-conjectures` commit `9097e2f`: `bala_a259557` compiled in ~1m 15s and `OMA.solution` in ~46s, both depending only on standard axioms `[propext, Classical.choice, Quot.sound]` (no `sorry`).
 - `check_identity.py` passes exact arithmetic checks for all $1 \le n \le 40$.
 
 License: Apache-2.0.
